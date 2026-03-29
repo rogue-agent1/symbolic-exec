@@ -1,19 +1,11 @@
-# Symbolic Execution
+# symbolic_exec
 
-Symbolic execution engine with path constraints
+symbolic_exec - Symbolic execution engine for simple programs.
+
+Zero-dependency, single-file Python CLI.
 
 ## Usage
 
 ```bash
-python3 symbolic_exec.py --help
+python3 symbolic_exec.py
 ```
-
-## Features
-
-- Zero dependencies (Python 3.8+ stdlib only)
-- Single file
-- CLI interface
-
-## License
-
-MIT
